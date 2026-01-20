@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Damage Detection</title>
+    <link rel="stylesheet" href="static/main.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Car Damage Detection</h1>
+
+        <input type="file" id="fileInput" accept="image/*">
+        <div>
+            <img id="preview" />
+        </div>
+
+        <button id="upload-btn" onclick="uploadFile()">Upload & Predict</button>
+
+        <div id="spinner" class="spinner"></div>
+
+        <p id="result"></p>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
